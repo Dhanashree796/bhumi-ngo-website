@@ -1,0 +1,29 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-story-3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e3f2fd;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#90caf9;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skin-story-3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d9a066;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c18a52;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-story-3)" />
+  <rect x="60" y="460" width="680" height="100" fill="#90caf9" rx="12" />
+  <rect x="100" y="475" width="600" height="50" fill="#64b5f6" rx="8" />
+  <circle cx="220" cy="240" r="44" fill="url(#skin-story-3)" />
+  <circle cx="205" cy="228" r="5" fill="#5f3d2e" />
+  <circle cx="235" cy="228" r="5" fill="#5f3d2e" />
+  <path d="M210 255 Q220 265 230 255" fill="none" stroke="#5f3d2e" stroke-width="3" />
+  <path d="M185 210 Q220 190 255 210" fill="none" stroke="#374151" stroke-width="4" />
+  <rect x="195" y="300" width="55" height="130" fill="#1e88e5" rx="6" />
+  <rect x="265" y="300" width="55" height="90" fill="#1565c0" rx="6" />
+  <rect x="350" y="300" width="55" height="110" fill="#1e88e5" rx="6" />
+  <rect x="440" y="280" width="260" height="150" fill="#64b5f6" rx="8" />
+  <circle cx="300" cy="160" r="70" fill="#64b5f6" opacity="0.4" />
+  <circle cx="500" cy="190" r="50" fill="#64b5f6" opacity="0.4" />
+  <circle cx="650" cy="140" r="40" fill="#64b5f6" opacity="0.3" />
+  <text x="400" y="120" font-family="Arial, sans-serif" font-size="32" fill="#1e88e5" text-anchor="middle" font-weight="bold">CITY</text>
+  <text x="400" y="160" font-family="Arial, sans-serif" font-size="20" fill="#90caf9" text-anchor="middle">Reach</text>
+</svg>

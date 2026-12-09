@@ -1,0 +1,29 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-story-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e6f2d9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c9e39c;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skin-story-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d9a066;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c18a52;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-story-1)" />
+  <rect x="60" y="460" width="680" height="100" fill="#c9e39c" rx="12" />
+  <rect x="100" y="475" width="600" height="50" fill="#b8d88a" rx="8" />
+  <circle cx="220" cy="240" r="45" fill="url(#skin-story-1)" />
+  <circle cx="205" cy="228" r="5" fill="#5f3d2e" />
+  <circle cx="235" cy="228" r="5" fill="#5f3d2e" />
+  <path d="M210 255 Q220 265 230 255" fill="none" stroke="#5f3d2e" stroke-width="3" />
+  <path d="M185 210 Q220 190 255 210" fill="none" stroke="#374151" stroke-width="4" />
+  <rect x="195" y="300" width="55" height="130" fill="#75ac39" rx="6" />
+  <rect x="265" y="300" width="55" height="90" fill="#5d8c2e" rx="6" />
+  <rect x="350" y="300" width="55" height="110" fill="#75ac39" rx="6" />
+  <rect x="440" y="280" width="260" height="150" fill="#b8d88a" rx="8" />
+  <circle cx="300" cy="160" r="70" fill="#b8d88a" opacity="0.4" />
+  <circle cx="500" cy="190" r="50" fill="#b8d88a" opacity="0.4" />
+  <circle cx="650" cy="140" r="40" fill="#b8d88a" opacity="0.3" />
+  <text x="400" y="120" font-family="Arial, sans-serif" font-size="32" fill="#75ac39" text-anchor="middle" font-weight="bold">CHILD</text>
+  <text x="400" y="160" font-family="Arial, sans-serif" font-size="20" fill="#c9e39c" text-anchor="middle">Learning</text>
+</svg>

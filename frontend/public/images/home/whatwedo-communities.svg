@@ -1,0 +1,28 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-wwd-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fff3e0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffe0b2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skin-wwd-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f5f5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e5e5e5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-wwd-2)" />
+  <rect x="60" y="460" width="680" height="100" fill="#ffe0b2" rx="12" />
+  <rect x="100" y="475" width="600" height="50" fill="#ffcc80" rx="8" />
+  <circle cx="200" cy="240" r="42" fill="url(#skin-wwd-2)" />
+  <circle cx="185" cy="228" r="4" fill="#713f12" />
+  <circle cx="215" cy="228" r="4" fill="#713f12" />
+  <path d="M190 255 Q200 265 210 255" fill="none" stroke="#713f12" stroke-width="2" />
+  <path d="M165 210 Q200 190 235 210" fill="none" stroke="#92400e" stroke-width="4" />
+  <rect x="175" y="300" width="55" height="130" fill="#d97706" rx="6" />
+  <rect x="245" y="300" width="55" height="90" fill="#b45309" rx="6" />
+  <rect x="330" y="300" width="55" height="110" fill="#d97706" rx="6" />
+  <rect x="420" y="280" width="260" height="150" fill="#ffcc80" rx="8" />
+  <circle cx="280" cy="160" r="70" fill="#ffcc80" opacity="0.4" />
+  <circle cx="480" cy="190" r="50" fill="#ffcc80" opacity="0.4" />
+  <text x="400" y="120" font-family="Arial, sans-serif" font-size="32" fill="#d97706" text-anchor="middle" font-weight="bold">COMMUNITY</text>
+  <text x="400" y="160" font-family="Arial, sans-serif" font-size="20" fill="#ffcc80" text-anchor="middle">Beyond Schools</text>
+</svg>

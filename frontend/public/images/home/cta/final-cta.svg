@@ -1,0 +1,25 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-final-cta" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#75ac39;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5d8c2e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skin-final" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d9a066;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c18a52;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bg-final-cta)" />
+  <circle cx="300" cy="320" r="130" fill="url(#skin-final)" />
+  <circle cx="275" cy="300" r="15" fill="#5f3d2e" />
+  <circle cx="325" cy="300" r="15" fill="#5f3d2e" />
+  <path d="M285 335 Q300 350 315 335" fill="none" stroke="#5f3d2e" stroke-width="2" />
+  <path d="M250 310 Q300 290 350 310" fill="none" stroke="#374151" stroke-width="4" />
+  <rect x="240" y="420" width="120" height="100" fill="#e6f2d9" rx="8" />
+  <rect x="700" y="250" width="420" height="240" fill="#e6f2d9" rx="12" />
+  <rect x="720" y="290" width="380" height="80" fill="#c9e39c" rx="8" />
+  <rect x="720" y="390" width="380" height="60" fill="#b8d88a" rx="8" />
+  <circle cx="450" cy="180" r="80" fill="#c9e39c" opacity="0.3" />
+  <circle cx="1050" cy="140" r="60" fill="#c9e39c" opacity="0.3" />
+  <circle cx="1100" cy="450" r="70" fill="#c9e39c" opacity="0.3" />
+</svg>
