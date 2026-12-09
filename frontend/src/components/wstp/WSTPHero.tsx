@@ -11,7 +11,7 @@ export const WSTPHero = () => {
     <section className="relative w-full overflow-hidden" style={{ height: 640 }}>
       <div
         className="absolute inset-0 bg-cover bg-right"
-        style={{ backgroundImage: "url('/images/wstp/wstp-hero-replacement.jpg')" }}
+        style={{ backgroundImage: "url('/images/wstp-hero-bg.png')" }}
       />
       <div className="absolute inset-0 bg-[#3b4a3a]/70" />
       <div className="relative z-10 h-full flex items-center">
