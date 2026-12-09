@@ -32,7 +32,7 @@ export function BlogCard({
       <motion.div
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
-        className="group relative flex flex-col overflow-hidden bg-white border border-black/10 rounded-[10px] shadow-sm transition-all duration-300 w-[224px] max-w-full"
+        className="group relative flex flex-col overflow-hidden bg-white border border-black/10 rounded-[10px] shadow-sm transition-all duration-300 w-full"
       >
         <div className="relative h-[140px] overflow-hidden rounded-t-xl bg-gradient-to-br from-[#1b3a2d] to-[#f4ac3b] flex items-center justify-center text-white/40 text-sm">
           {category}

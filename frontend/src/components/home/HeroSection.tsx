@@ -14,7 +14,7 @@ export const HeroSection = () => {
   const { hero: heroImage } = images;
 
   return (
-    <section className="relative w-full min-h-[90vh]">
+    <section className="relative w-full min-h-[70vh] md:min-h-[90vh]">
       {/* Background image */}
       <div className="absolute inset-0">
         <Image
@@ -30,7 +30,7 @@ export const HeroSection = () => {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 flex flex-col justify-center min-h-[90vh] px-[54px] max-w-[550px] ml-0" style={{ paddingTop: "155px" }}>
+      <div className="relative z-10 flex flex-col justify-center min-h-[80vh] md:min-h-[90vh] px-[54px] max-w-[550px] ml-0 pt-[80px] md:pt-[155px]">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -48,19 +48,19 @@ export const HeroSection = () => {
           >
             <motion.h1
               variants={staggerItem}
-              className="block text-[76px] font-heading font-normal tracking-tight text-white leading-[1.12]"
+              className="block text-4xl md:text-[76px] font-heading font-normal tracking-tight text-white leading-[1.12]"
             >
               {hero.lines[0]}
             </motion.h1>
             <motion.h1
               variants={staggerItem}
-              className="block text-[76px] font-serif italic tracking-tight text-[#f4ac3b] leading-[1.12]"
+              className="block text-4xl md:text-[76px] font-serif italic tracking-tight text-[#f4ac3b] leading-[1.12]"
             >
               {hero.lines[1]}
             </motion.h1>
             <motion.h1
               variants={staggerItem}
-              className="block text-[76px] font-heading font-normal tracking-tight text-white leading-[1.12]"
+              className="block text-4xl md:text-[76px] font-heading font-normal tracking-tight text-white leading-[1.12]"
             >
               {hero.lines[2]}
             </motion.h1>
@@ -70,7 +70,7 @@ export const HeroSection = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
-            className="mb-6 text-[36px] font-serif italic text-white leading-[1.2] max-w-lg"
+            className="mb-6 text-2xl md:text-[36px] font-serif italic text-white leading-[1.2] max-w-lg"
           >
             {hero.subhead}
           </motion.p>
@@ -79,7 +79,7 @@ export const HeroSection = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3 }}
-            className="mb-10 text-[20px] text-white/80 leading-relaxed max-w-xl"
+            className="mb-10 text-base md:text-[20px] text-white/80 leading-relaxed max-w-xl"
           >
             {hero.body}
           </motion.p>
