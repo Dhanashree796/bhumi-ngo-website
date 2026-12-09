@@ -34,8 +34,7 @@ export function BlogCard({
         whileTap={{ scale: 0.95 }}
         className="group relative flex flex-col overflow-hidden bg-white border border-black/10 rounded-[10px] shadow-sm transition-all duration-300 w-full"
       >
-        <div className="relative h-[140px] overflow-hidden rounded-t-xl bg-gradient-to-br from-[#1b3a2d] to-[#f4ac3b] flex items-center justify-center text-white/40 text-sm">
-          {category}
+        <div className="relative h-[140px] overflow-hidden rounded-t-[10px] bg-gradient-to-br from-[#1b3a2d] to-[#f4ac3b] flex items-center justify-center text-white/40 text-sm">
         </div>
 
         <div className="p-6">
@@ -43,7 +42,6 @@ export function BlogCard({
             <span className="inline-flex items-center gap-1 px-2.5 py-1 text-[10px] font-medium tracking-[0.1em] uppercase text-primary border border-primary/20 rounded-full bg-primary/5">
               {category}
             </span>
-            <span className="text-xs text-black/50">{readTime}</span>
           </div>
 
           <h3 className="text-xl font-heading font-bold text-black leading-tight mb-2 group-hover:text-primary transition-colors">

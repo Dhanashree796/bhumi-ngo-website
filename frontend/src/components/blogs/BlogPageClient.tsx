@@ -68,7 +68,7 @@ export const BlogPageClient = () => {
         {filtered.length === 0 ? (
           <p className="text-gray-500">No stories match your filters.</p>
         ) : (
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {filtered.map(p => (
               <BlogCard key={p.slug} slug={p.slug} title={p.title} category={p.category} excerpt={p.excerpt} date={p.date} author={p.author} readTime={p.readTime} image="/images/blog/default.jpg" alt={p.title} />
             ))}
