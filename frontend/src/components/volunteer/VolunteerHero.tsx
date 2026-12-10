@@ -62,11 +62,10 @@ export const VolunteerHero = () => {
     <section className="px-4 md:px-8 lg:px-12 py-6">
       <div
         ref={containerRef}
-        className="relative mx-auto max-w-[1400px] rounded-[30px] overflow-hidden bg-[#f4ac3b] flex flex-col lg:flex-row"
-        style={{ minHeight: 695 }}
+        className="relative mx-auto max-w-[1400px] rounded-[30px] overflow-hidden bg-[#f4ac3b] flex flex-col lg:flex-row md:min-h-[695px]"
       >
-        <div className="lg:w-[46%] px-6 md:px-12 pt-8 pb-8 md:py-12 flex flex-col justify-center">
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold tracking-tight leading-tight text-black mb-4 md:mb-6">
+        <div className="lg:w-[46%] px-6 md:px-12 pt-10 pb-8 md:py-12 flex flex-col justify-start md:justify-center">
+          <h1 className="mt-6 md:mt-0 text-4xl md:text-6xl lg:text-7xl font-heading font-bold tracking-tight leading-tight text-black mb-4 md:mb-6">
             Be Part of
             <br />
             <span className="text-white">Something Bigger</span>
