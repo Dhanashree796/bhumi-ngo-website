@@ -65,13 +65,13 @@ export const VolunteerHero = () => {
         className="relative mx-auto max-w-[1400px] rounded-[30px] overflow-hidden bg-[#f4ac3b] flex flex-col lg:flex-row"
         style={{ minHeight: 695 }}
       >
-        <div className="lg:w-[46%] px-10 md:px-12 py-12 flex flex-col justify-center">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-heading font-bold tracking-tight leading-tight text-black mb-6">
+        <div className="lg:w-[46%] px-6 md:px-12 pt-6 pb-8 md:py-12 flex flex-col justify-center">
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold tracking-tight leading-tight text-black mb-4 md:mb-6">
             Be Part of
             <br />
             <span className="text-white">Something Bigger</span>
           </h1>
-          <p className="text-[20px] md:text-[21px] text-white font-semibold leading-relaxed max-w-[550px] mb-8">
+          <p className="text-base md:text-[21px] text-white font-semibold leading-snug md:leading-relaxed max-w-[550px] mb-6 md:mb-8">
             Showing up for children, communities, and causes that can&apos;t afford to be ignored, across India, for nearly two decades. Bhumi Clubs is where youth like you choose to become extraordinary changemakers.
           </p>
           <div>

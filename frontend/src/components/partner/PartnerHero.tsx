@@ -19,7 +19,7 @@ export const PartnerHero = () => {
             <span className="inline-block mb-4 px-4 py-1.5 rounded-full bg-[#2b2b2b] text-white text-xs font-semibold tracking-wide">
               CSR & Corporate Partnerships
             </span>
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-heading font-bold leading-tight mb-8">
+            <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold leading-tight mb-6 md:mb-8">
               <span className="text-white">Where your </span>
               <span className="text-[#2b2b2b]">CSR</span>
               <br />
@@ -27,7 +27,7 @@ export const PartnerHero = () => {
               <br />
               <span className="text-white italic font-serif">measurable change.</span>
             </h1>
-            <p className="text-white font-bold text-[20px] leading-relaxed max-w-xl mb-10">
+            <p className="text-white font-bold text-base md:text-[20px] leading-snug md:leading-relaxed max-w-xl mb-6 md:mb-10">
               Bhumi partners with India's leading corporations to deliver whole-school transformation, education infrastructure, and employee volunteering programmes, at the scale your CSR mandate demands.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
