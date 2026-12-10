@@ -12,8 +12,8 @@ const slides = [
 
 export const PartnerHero = () => {
   return (
-    <section className="px-8 md:px-8 py-8">
-      <div className="max-w-[1400px] mx-auto rounded-[30px] bg-[#95d36e] px-14 py-14" style={{ minHeight: 700 }}>
+    <section className="px-0 md:px-8 py-0 md:py-8">
+      <div className="md:max-w-[1400px] md:mx-auto rounded-none md:rounded-[30px] bg-[#95d36e] px-5 md:px-14 py-10 md:py-14" style={{ minHeight: 700 }}>
         <div className="grid grid-cols-1 lg:grid-cols-[55%_45%] gap-10 items-center">
           <div>
             <span className="inline-block mb-4 px-4 py-1.5 rounded-full bg-[#2b2b2b] text-white text-xs font-semibold tracking-wide">
@@ -45,15 +45,15 @@ export const PartnerHero = () => {
           <div className="bg-white rounded-2xl p-10">
             <div className="space-y-8">
               <div>
-                <p className="text-[52px] font-heading font-bold text-[#f4ac3b] leading-none"><CountUp target={50000} suffix="+" /></p>
+                <p className="text-[36px] md:text-[52px] font-heading font-bold text-[#f4ac3b] leading-none"><CountUp target={50000} suffix="+" /></p>
                 <p className="text-lg text-black/60 mt-3">Children Reached Annually</p>
               </div>
               <div className="border-t border-black/10 pt-8">
-                <p className="text-[52px] font-heading font-bold text-[#f4ac3b] leading-none"><CountUp target={15} suffix="+" /></p>
+                <p className="text-[36px] md:text-[52px] font-heading font-bold text-[#f4ac3b] leading-none"><CountUp target={15} suffix="+" /></p>
                 <p className="text-lg text-black/60 mt-3">States of Operation</p>
               </div>
               <div className="border-t border-black/10 pt-8">
-                <p className="text-[52px] font-heading font-bold text-[#f4ac3b] leading-none"><CountUp target={1} suffix=" Lakh+" /></p>
+                <p className="text-[36px] md:text-[52px] font-heading font-bold text-[#f4ac3b] leading-none"><CountUp target={1} suffix=" Lakh+" /></p>
                 <p className="text-lg text-black/60 mt-3">Corporate Volunteers</p>
               </div>
             </div>
