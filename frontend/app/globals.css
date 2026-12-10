@@ -129,3 +129,7 @@ html {
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
   background: #a0a0a0;
 }
+
+:root { --fs-24: 24px; --fs-22: 22px; --fs-20: 20px; --fs-18: 18px; --fs-16: 16px; --fs-14: 14px; }
+
+* { font-family: var(--font-body), sans-serif !important; } h1 { font-size: 24px !important; } h2 { font-size: 22px !important; } h3 { font-size: 20px !important; } h4, h5, h6 { font-size: 18px !important; } p, li, span, a, button, input, label, div { font-size: 16px !important; }

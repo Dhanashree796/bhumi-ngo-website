@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Inter, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/ui/navbar";
-import { Footer } from "@/components/ui/footer";
 import { GsapProvider } from "@/components/ui/gsap-provider";
 
 const inter = Inter({
@@ -40,7 +39,6 @@ export default function RootLayout({
         <GsapProvider>
           <Navbar />
           <main className="flex-1">{children}</main>
-          <Footer />
         </GsapProvider>
       </body>
     </html>
