@@ -65,7 +65,7 @@ export const VolunteerHero = () => {
         className="relative mx-auto max-w-[1400px] rounded-[30px] overflow-hidden bg-[#f4ac3b] flex flex-col lg:flex-row"
         style={{ minHeight: 695 }}
       >
-        <div className="lg:w-[46%] px-6 md:px-12 pt-6 pb-8 md:py-12 flex flex-col justify-center">
+        <div className="lg:w-[46%] px-6 md:px-12 pt-8 pb-8 md:py-12 flex flex-col justify-center">
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold tracking-tight leading-tight text-black mb-4 md:mb-6">
             Be Part of
             <br />
