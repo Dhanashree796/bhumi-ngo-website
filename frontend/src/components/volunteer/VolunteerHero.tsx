@@ -66,7 +66,7 @@ export const VolunteerHero = () => {
         style={{ minHeight: 695 }}
       >
         <div className="lg:w-[46%] px-10 md:px-12 py-12 flex flex-col justify-center">
-          <h1 className="text-[56px] md:text-[72px] font-heading font-bold tracking-tight leading-[1.05] text-black mb-6">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-heading font-bold tracking-tight leading-tight text-black mb-6">
             Be Part of
             <br />
             <span className="text-white">Something Bigger</span>
